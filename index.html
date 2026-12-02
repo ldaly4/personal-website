@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lucy Daly — A desk full of little adventures</title>
+  <meta name="description" content="Pull up a chair at Lucy Daly’s desk. Explore engineering, racing, creative projects and the things she makes along the way.">
+  <meta property="og:title" content="Lucy Daly — A desk full of little adventures">
+  <meta property="og:description" content="A few projects, a little curiosity, and a very full notebook. Come have a look around.">
+  <meta property="og:type" content="website">
+  <link rel="canonical" href="https://ldaly4.github.io/personal-website/">
+  <meta property="og:url" content="https://ldaly4.github.io/personal-website/">
+  <meta property="og:image" content="https://ldaly4.github.io/personal-website/assets/social-preview.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#f6f2e9">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script src="content.js" defer></script>
+  <script src="illustrations.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#notebook">Skip to introduction</a>
+  <div id="site">
+    <header class="site-header">
+      <a class="wordmark" href="#" aria-label="Lucy Daly, back to desk">ld<span class="wordmark-star" aria-hidden="true">✳</span></a>
+      <span class="header-note">a little corner of my world</span>
+      <button class="sound-toggle" type="button" aria-pressed="false" aria-label="Turn sound effects on"><span class="sound-icon" aria-hidden="true">♪</span><span class="sound-label">Sound off</span></button>
+    </header>
+    <main>
+      <div class="desk-heading"><span>THE DESK OF LUCY DALY</span><span class="desk-hint">a few things I’m working on <span aria-hidden="true">↴</span></span></div>
+      <section class="desk" aria-label="Lucy’s interactive maker’s desk">
+        <div class="desk-light" aria-hidden="true"></div>
+        <div class="desk-layout" id="desk-layout">
+          <article class="notebook" id="notebook" aria-labelledby="intro-name">
+            <div class="notebook-cover" aria-hidden="true"></div>
+            <div class="notebook-page notebook-left"><span class="notebook-eyebrow">Oh, hello there.</span><h1 id="intro-name"></h1><p id="intro"></p><nav class="contact-links" aria-label="Contact links"></nav><span class="tiny-note" id="contact-note"></span></div>
+            <div class="notebook-page notebook-right"><p class="notebook-instruction">A few projects,<br>a little curiosity,<br>& a very full notebook.</p><span class="instruction-arrow" aria-hidden="true">⤹</span><p class="click-instruction">Click anything on my desk<br>to find out more.</p><span class="page-scribble" aria-hidden="true">always a work in progress</span></div>
+            <section id="reader" aria-labelledby="reader-title" hidden>
+              <div class="reader-top"><h2 id="reader-title" aria-live="polite"></h2></div>
+              <div class="reader-stage" id="reader-stage"><div class="book" id="book"><div class="sheet page-left" id="page-left"></div><div class="sheet page-right" id="page-right"></div></div></div>
+              <div class="notebook-navigation"><button class="chunky" id="reader-close" type="button">↶ Intro</button><div class="reader-controls"><button class="chunky arrow" id="reader-prev" aria-label="Previous page" type="button">←</button><span class="page-count" id="reader-count" aria-live="polite"></span><button class="chunky arrow" id="reader-next" aria-label="Next page" type="button">→</button></div></div>
+            </section>
+            <div class="spiral" aria-hidden="true"></div>
+          </article>
+          <div id="objects"></div>
+          <div id="sticky-slot" class="work-note"></div>
+          <div class="coffee" role="img" title="Just a decorative cup of coffee" aria-label="A decorative, gently steaming cup of coffee"><div class="steam" aria-hidden="true"><i></i><i></i><i></i></div><div id="coffee-art" aria-hidden="true"></div><span class="coffee-caption">the essential ingredient.</span></div>
+          <span class="desk-scribble" aria-hidden="true">there’s usually a story behind it. <span>↗</span></span>
+        </div>
+      </section>
+      <div class="desk-bottom"><span><i aria-hidden="true"></i> Pick an object. Turn a page.</span><span class="preview-note">One desk. One notebook. A few different stories.</span></div>
+    </main>
+    <footer><span>Made of small experiments & plenty of coffee.</span><span>Lucy Daly <span aria-hidden="true">✳</span></span></footer>
+  </div>
+  <div class="toast" id="toast" role="status"></div>
+  <noscript><p class="noscript">Please enable JavaScript to explore the objects and scrapbook. This is Lucy Daly’s personal website concept.</p></noscript>
+</body>
+</html>
